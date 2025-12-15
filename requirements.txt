@@ -1,0 +1,8 @@
+crewai
+langchain_community
+langchain_openai
+transformers
+peft
+datasets
+trl
+bitsandbytes
